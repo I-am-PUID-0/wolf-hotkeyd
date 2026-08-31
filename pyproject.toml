@@ -23,7 +23,7 @@ classifiers = [
   "Topic :: System :: Systems Administration",
 ]
 dependencies = [
-  "evdev>=1.7,<2",
+  "evdev>=1.7,<3",
   "PyYAML>=6,<7",
 ]
 
